@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+   <link rel="stylesheet" href="style.css">
+
+</head>
+<nav class="navbar navbar-expand-lg navbar-light bg-light">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#"></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse  " id="navbarSupportedContent" >
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="#">Time track</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link " href="#">Link</a>
+        </li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            Dropdown
+          </a>
+          <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+            <li><a class="dropdown-item" href="#">1</a></li>
+            <li><a class="dropdown-item" href="#">2</a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="#">3</a></li>
+          </ul>
+        </li>
+       
+      </ul>
+      <form class="d-flex">
+        <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search">
+        <button class="btn btn-outline-success" type="submit">Search</button>
+      </form>
+    </div>
+  </div>
+</nav>
+
+
+<div id="carouselExampleFade" class="carousel slide carousel-fade"  data-bs-ride="carousel">
+  <div class="carousel-inner">
+    <div class="carousel-item active" data-bs-interval="2000">
+      <img src="https://i.pinimg.com/1200x/4a/d9/4f/4ad94f38cee9984ffe85570380c57dfc.jpg" class="d-block w-100 " alt="...">
+    </div>
+    <div class="carousel-item" data-bs-interval="2000">
+      <img src="https://i.pinimg.com/1200x/ba/2b/e0/ba2be0319cdedb21bee4e7e7e14b83c3.jpg" class="d-block w-100" alt="...">
+    </div>
+    <div class="carousel-item" data-bs-interval="2000">
+      <img src="https://i.pinimg.com/1200x/59/3e/b3/593eb34273ba393b96dc9b5528597eea.jpg" class="d-block w-100 " alt="...">
+    </div>
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleFade" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleFade" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div>
+
+<!-- next images -->
+
+<div class="container-fluid">
+  <div class="row">
+  <div class="img_1 col-12 col-lg-6">
+    <img class="w-100" src="https://i.pinimg.com/736x/e1/71/8d/e1718ddf97953e63d9a9ced4795297ab.jpg" alt="">
+  </div>
+  <div class="col-12 col-lg-6">
+    <img class ="w-100"src="https://i.pinimg.com/736x/8c/eb/b9/8cebb952f9a6a6033be73be832b053ef.jpg" alt="">
+  </div> 
+  <div class="col-12 ">
+    <img class ="w-100"src="https://i.pinimg.com/736x/6b/e0/d4/6be0d48ddfc69b1bc19072776d7b2404.jpg" alt="">
+  </div> 
+  </div>
+
+
+  <div class="row">
+    <div class="col-12 col-md-6 col-lg-4"><img class ="w-100"src="https://i.pinimg.com/736x/ac/a1/16/aca1161c9a61a1ef5ad90edfb415b194.jpg" alt=""></div>
+    <div class="col-12 col-md-6 col-lg-4"><img class ="w-100"src="https://i.pinimg.com/736x/c9/a7/85/c9a7854469c8e789a101c9a5b77c5a9c.jpg" alt=""></div>
+    <div class="col-12 col-md-6 col-lg-4"><img class ="w-100" src="https://i.pinimg.com/736x/81/47/80/8147803aef853623cbf78c6a601cd85a.jpg" alt=""></div>
+  </div>
+</div>
+
+
+<div class="section text-center m-3 p-3 border border-info">
+ <div class="query">
+  <div class="pic h-100 w-100">
+    <img src="https://i.pinimg.com/736x/ff/b2/1a/ffb21a864dd12a652ed041c2b395fcb6.jpg" alt="">
+  </div>
+<div class="text">
+   <h1 class="fs-1 fw-bolder ">Good quality Watch </h1>
+   <p>In this watch has very special category in the </p>
+    <h5>"Nice to Meet u"</h5>
+</div>
+</div>
+<!-- Button trigger modal -->
+<button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal">
+  click to continue
+</button>
+
+<!-- Modal -->
+<div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h1 class="modal-title fs-5" id="exampleModalLabel text-center">Your Idea</h1>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        <img  src="https://i.pinimg.com/1200x/79/11/6c/79116c981553fdc4446db375dd79f914.jpg" style="width: 100%;" alt="">
+       
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+        <button type="button" class="btn btn-primary">Continue</button>
+      </div>
+    </div>
+  </div>
+</div>
+</div>
+
+<!-- contact  -->
+
+<section class="container contact">
+  <p class="fs-2 fw-bolder">contact US</p>
+
+  <!-- form -->
+
+</section>
+<div class="d-flex align-items-center justify-content-center">
+<form class="p-5 bg-light rounded border w-75">
+  <div class="mb-3">
+    <label for="exampleInputEmail1" class="form-label">Email address</label>
+    <input type="email" class="form-control" id="exampleInputEmail1" aria-describedby="emailHelp">
+    <div id="emailHelp" class="form-text">We'll never share your email with anyone else.</div>
+  </div>
+  <div class="mb-3">
+    <label for="exampleInputPassword1" class="form-label">Password</label>
+    <input type="password" class="form-control" id="exampleInputPassword1">
+  </div>
+
+   <div class="mb-3">
+    <label for="contact number" class="form-label">contact number</label>
+    <input type="contact" class="form-control" id="exampleInputPassword1">
+  </div>
+
+
+  <div class="mb-3 form-check">
+    <input type="checkbox" class="form-check-input" id="exampleCheck1">
+    <label class="form-check-label" for="exampleCheck1">Check me out</label>
+  </div>
+  <button type="submit" class="btn btn-primary border-rounded">Submit</button>
+</form>
+</div>
+
+<footer class="bg-dark p-5">
+<div class="row">
+ <div class="col-6 col-md-4 col-lg-3 text-white">
+  <p>Local</p>
+  <p>Salem meyyanur road,near Newa</p>
+  <p>pin:636305</p>
+  <p>Tamilnadu</p>
+ </div>
+ <div class="col-6 col-md-4 col-lg-3  text-white">
+
+<li><a href=""></a>Gallery</li>
+<li><a href=""></a>Events</li>
+<li><a href=""></a>Team</li>
+<li><a href=""></a>Section</li>
+<li><a href=""></a>About</li>
+</div>
+  <div class="col-6 col-md-4 col-lg-3"></div>
+</div>
+
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
+</body>
+</html 

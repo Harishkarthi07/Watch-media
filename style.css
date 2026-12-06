@@ -1,0 +1,23 @@
+.carousel img{
+    width: 100%;
+}
+
+    .carousel-item img{
+       border-radius: 25px;
+        height: 80vh;
+    }
+    .row img{
+        border-radius: 25px;
+    }
+    .row img_1:hover{
+        background-image: url("https://i.pinimg.com/736x/6d/87/79/6d8779f8d2e66b772b5b67685572f0c4.jpgs");
+    }
+    .query{
+        position: relative;
+    }
+    .query .text{
+        position:absolute;
+        top: 250px;
+        z-index:1;
+        color: rgb(255, 255, 255);
+    }
